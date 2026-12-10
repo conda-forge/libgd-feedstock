@@ -17,7 +17,7 @@ source:
     - patches/linux-fontconfig-basic.patch
 
 build:
-  number: 12
+  number: 13
   run_exports:
     # https://abi-laboratory.pro/?view=timeline&l=libgd
     - {{ pin_subpackage('libgd', max_pin='x.x') }}
@@ -29,7 +29,7 @@ requirements:
     - automake  # [not-win]
     - libtool  # [not-win]
     - gettext
-    - pkg-config
+    - pkgconf
     - make  # [unix]
     - cmake  # [win]
     - m2-sed  # [win]
@@ -49,7 +49,8 @@ requirements:
 
 test:
   requires:
-    - pkg-config
+    - pkgconf
+    - freetype
     - zlib
     - expat
   commands:
