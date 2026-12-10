@@ -29,7 +29,7 @@ requirements:
     - automake  # [not-win]
     - libtool  # [not-win]
     - gettext
-    - pkg-config
+    - pkgconf
     - make  # [unix]
     - cmake  # [win]
     - m2-sed  # [win]
@@ -49,7 +49,7 @@ requirements:
 
 test:
   requires:
-    - pkg-config
+    - pkgconf
     - freetype
     - zlib
     - expat
