@@ -3,7 +3,7 @@ MACOSX_SDK_VERSION:
 c_compiler:
 - clang
 c_compiler_version:
-- '21'
+- '22'
 c_stdlib:
 - macosx_deployment_target
 c_stdlib_version:
@@ -18,8 +18,10 @@ fontconfig:
 - '2'
 freetype:
 - '2'
+gettext:
+- '0.25'
 icu:
-- '78'
+- '79'
 libiconv:
 - '1'
 libjpeg_turbo:
