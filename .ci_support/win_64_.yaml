@@ -1,5 +1,7 @@
 c_compiler:
-- vs2022
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 channel_sources:
@@ -12,8 +14,10 @@ fontconfig:
 - '2'
 freetype:
 - '2'
+gettext:
+- '0.22'
 icu:
-- '78'
+- '79'
 libjpeg_turbo:
 - '3'
 libpng:
